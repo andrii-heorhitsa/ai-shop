@@ -1,0 +1,68 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+  background: var(--color-card-bg);
+  overflow: hidden;
+  margin-bottom: var(--space-2);
+}
+
+.image {
+  object-fit: contain;
+  padding: var(--space-4);
+}
+
+.title {
+  font-size: var(--fs-md);
+  font-weight: 700;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-xs);
+}
+
+.stars {
+  color: var(--color-star);
+  font-size: var(--fs-md);
+  letter-spacing: 2px;
+}
+
+.starsEmpty {
+  color: var(--color-border);
+}
+
+.ratingMax {
+  color: var(--color-text-muted);
+}
+
+.price {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: var(--fs-lg);
+  }
+
+  .rating {
+    font-size: var(--fs-sm);
+  }
+
+  .stars {
+    font-size: var(--fs-lg);
+  }
+
+  .price {
+    font-size: var(--fs-xl);
+  }
+}
