@@ -1,0 +1,35 @@
+.brands {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-10) var(--gutter);
+}
+
+.item {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+@media (min-width: 1024px) {
+  .list {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-12);
+  }
+
+  .item {
+    font-size: var(--fs-2xl);
+  }
+}

@@ -1,0 +1,30 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-md);
+  font-weight: 500;
+  line-height: 1;
+  border: 1px solid transparent;
+}
+
+.primary {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.outline {
+  background: var(--color-white);
+  color: var(--color-black);
+  border-color: var(--color-border);
+}
+
+.primary:hover {
+  opacity: 0.85;
+}
+
+.outline:hover {
+  border-color: var(--color-black);
+}
