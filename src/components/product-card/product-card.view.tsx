@@ -6,7 +6,11 @@ type ProductCardProps = {
   thumbnail: string;
   rating: number;
   price: number;
+  /** next/image `sizes`; override it when the card is used in another layout. */
+  sizes?: string;
 };
+
+const DEFAULT_SIZES = "(min-width: 1024px) 25vw, 200px";
 
 const MAX_RATING = 5;
 
@@ -20,6 +24,7 @@ export function ProductCard({
   thumbnail,
   rating,
   price,
+  sizes = DEFAULT_SIZES,
 }: ProductCardProps) {
   // Keep the rating in 0..MAX_RATING so bad API data cannot break the render.
   const safeRating = Math.min(MAX_RATING, Math.max(0, rating));
@@ -34,7 +39,7 @@ export function ProductCard({
           src={thumbnail}
           alt={title}
           fill
-          sizes="(min-width: 1024px) 25vw, 200px"
+          sizes={sizes}
           className={styles.image}
         />
       </div>
