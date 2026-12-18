@@ -42,3 +42,6 @@ next-env.d.ts
 
 # design mockups (not ours)
 /design/
+
+# prompts
+/prompts/

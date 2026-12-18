@@ -1,7 +1,13 @@
+import Link from "next/link";
 import styles from "./header.module.css";
 
+export type NavLink = {
+  label: string;
+  href: string;
+};
+
 type HeaderViewProps = {
-  navLinks: string[];
+  navLinks: NavLink[];
 };
 
 export function HeaderView({ navLinks }: HeaderViewProps) {
@@ -19,17 +25,23 @@ export function HeaderView({ navLinks }: HeaderViewProps) {
           </svg>
         </button>
 
-        <a href="#" className={styles.logo}>
+        <Link href="/" className={styles.logo}>
           AI SHOP
-        </a>
+        </Link>
 
         <nav className={styles.nav} aria-label="Main">
           <ul className={styles.navList}>
-            {navLinks.map((label) => (
+            {navLinks.map(({ label, href }) => (
               <li key={label}>
-                <a href="#" className={styles.navLink}>
-                  {label}
-                </a>
+                {href.startsWith("/") ? (
+                  <Link href={href} className={styles.navLink}>
+                    {label}
+                  </Link>
+                ) : (
+                  <a href={href} className={styles.navLink}>
+                    {label}
+                  </a>
+                )}
               </li>
             ))}
           </ul>

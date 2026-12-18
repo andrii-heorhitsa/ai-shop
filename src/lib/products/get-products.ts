@@ -16,7 +16,9 @@ export async function getProducts(
   cacheLife("hours");
 
   const res = category
-    ? await fetch(`${API_URL}/category/${encodeURIComponent(category)}?limit=${limit}`)
+    ? await fetch(
+        `${API_URL}/category/${encodeURIComponent(category)}?limit=${limit}`,
+      )
     : await fetch(`${API_URL}?limit=${limit}`);
 
   if (!res.ok) {

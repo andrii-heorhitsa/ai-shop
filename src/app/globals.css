@@ -91,6 +91,11 @@ ul {
   list-style: none;
 }
 
+/* Fill the free height so the footer stays at the bottom on short pages */
+main {
+  flex: 1;
+}
+
 button {
   font: inherit;
   color: inherit;

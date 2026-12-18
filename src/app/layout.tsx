@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Archivo_Black, Outfit } from "next/font/google";
+import { Footer } from "@/features/footer";
+import { Header } from "@/features/header";
 import "./globals.css";
 
 // Design uses Integral CF (headings) and Satoshi (body), which are not
@@ -23,7 +25,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${archivoBlack.variable} ${outfit.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }
