@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { ProductCard } from "./product-card.view";
 
 const product = {
+  id: 1,
   title: "Essence Mascara Lash Princess",
   thumbnail: "https://cdn.dummyjson.com/product-images/1/thumbnail.webp",
   rating: 4.94,
@@ -18,6 +19,15 @@ describe("ProductCard", () => {
     ).toBeInTheDocument();
     expect(screen.getByText("$9.99")).toBeInTheDocument();
     expect(screen.getByAltText(product.title)).toBeInTheDocument();
+  });
+
+  it("links to the product page", () => {
+    render(<ProductCard {...product} />);
+
+    expect(screen.getByRole("link", { name: product.title })).toHaveAttribute(
+      "href",
+      "/products/1",
+    );
   });
 
   it("shows the rating as text for screen readers", () => {

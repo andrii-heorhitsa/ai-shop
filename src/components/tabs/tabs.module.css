@@ -1,0 +1,39 @@
+.tablist {
+  display: flex;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tab {
+  flex: 1;
+  padding: var(--space-3) var(--space-2);
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--color-text);
+}
+
+.selected {
+  color: var(--color-text);
+  font-weight: 500;
+  border-bottom-color: var(--color-black);
+}
+
+.panel {
+  padding-top: var(--space-6);
+}
+
+@media (min-width: 1024px) {
+  .tab {
+    padding: var(--space-5) var(--space-4);
+    font-size: var(--fs-lg);
+  }
+
+  .panel {
+    padding-top: var(--space-8);
+  }
+}

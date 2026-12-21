@@ -1,0 +1,54 @@
+.rating {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.stars {
+  color: var(--color-star);
+  letter-spacing: 2px;
+}
+
+.starsEmpty {
+  color: var(--color-border);
+}
+
+.max {
+  color: var(--color-text-muted);
+}
+
+/* Small: product cards and reviews */
+.sm {
+  font-size: var(--fs-xs);
+}
+
+.sm .stars {
+  font-size: var(--fs-md);
+}
+
+/* Large: product detail page */
+.lg {
+  font-size: var(--fs-sm);
+}
+
+.lg .stars {
+  font-size: var(--fs-lg);
+}
+
+@media (min-width: 1024px) {
+  .sm {
+    font-size: var(--fs-sm);
+  }
+
+  .sm .stars {
+    font-size: var(--fs-lg);
+  }
+
+  .lg {
+    font-size: var(--fs-md);
+  }
+
+  .lg .stars {
+    font-size: var(--fs-xl);
+  }
+}

@@ -1,0 +1,70 @@
+/* Mobile: big image on top, thumbnails in a row below */
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.main {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+  background: var(--color-card-bg);
+  overflow: hidden;
+}
+
+.mainImage {
+  object-fit: contain;
+  padding: var(--space-6);
+}
+
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.thumbnail {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+  background: var(--color-card-bg);
+  border: 1px solid transparent;
+  overflow: hidden;
+}
+
+.thumbnail:hover {
+  border-color: var(--color-border);
+}
+
+.selected,
+.selected:hover {
+  border-color: var(--color-black);
+}
+
+.thumbnailImage {
+  object-fit: contain;
+  padding: var(--space-2);
+}
+
+/* Desktop: thumbnails in a column on the left of the big image */
+@media (min-width: 1024px) {
+  .gallery {
+    flex-direction: row-reverse;
+    gap: var(--space-4);
+  }
+
+  .main {
+    flex: 1;
+  }
+
+  .thumbnails {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    width: 152px;
+    flex-shrink: 0;
+  }
+}

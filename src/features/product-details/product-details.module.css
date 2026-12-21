@@ -1,0 +1,215 @@
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+/* Top part: gallery on top (mobile), gallery left / info right (desktop) */
+.top {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: var(--fs-xl);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.price {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+}
+
+.description {
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.purchase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.note {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.addToCart {
+  flex: 1;
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-pill);
+  background: var(--color-black);
+  color: var(--color-white);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.addToCart:hover {
+  opacity: 0.85;
+}
+
+.addToCart:disabled {
+  cursor: not-allowed;
+  background: var(--color-bg-muted);
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+/* Tabs: Product Details */
+.specs {
+  display: grid;
+  gap: var(--space-3);
+  font-size: var(--fs-sm);
+}
+
+.specRow {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.specLabel {
+  color: var(--color-text-muted);
+}
+
+/* Tabs: Rating & Reviews */
+.panelHeading {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-5);
+}
+
+.count {
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.reviews {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.reviewer {
+  font-size: var(--fs-md);
+  font-weight: 700;
+}
+
+.comment {
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.muted {
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+/* Tabs: FAQs */
+.faqs {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.question {
+  font-size: var(--fs-md);
+  font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+  .details {
+    gap: var(--space-16);
+  }
+
+  .top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-10);
+  }
+
+  .info {
+    gap: var(--space-4);
+  }
+
+  .title {
+    font-size: var(--fs-3xl);
+  }
+
+  .price {
+    font-size: var(--fs-2xl);
+  }
+
+  .description {
+    font-size: var(--fs-md);
+  }
+
+  .addToCart {
+    font-size: var(--fs-md);
+  }
+
+  .specs {
+    font-size: var(--fs-md);
+    max-width: 48rem;
+  }
+
+  .specRow {
+    grid-template-columns: 12rem 1fr;
+  }
+
+  .panelHeading {
+    font-size: var(--fs-xl);
+  }
+
+  .reviews {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+
+  .review {
+    padding: var(--space-8);
+  }
+
+  .faqs {
+    max-width: 48rem;
+  }
+}
