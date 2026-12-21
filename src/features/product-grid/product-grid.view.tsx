@@ -20,6 +20,7 @@ export function ProductGridView({ products }: ProductGridViewProps) {
       {products.map((product) => (
         <li key={product.id}>
           <ProductCard
+            id={product.id}
             title={product.title}
             thumbnail={product.thumbnail}
             rating={product.rating}

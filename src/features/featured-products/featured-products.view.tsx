@@ -17,6 +17,7 @@ export function FeaturedProductsView({ products }: FeaturedProductsViewProps) {
         {products.map((product) => (
           <li key={product.id} className={styles.item}>
             <ProductCard
+              id={product.id}
               title={product.title}
               thumbnail={product.thumbnail}
               rating={product.rating}
