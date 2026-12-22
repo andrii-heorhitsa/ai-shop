@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Archivo_Black, Outfit } from "next/font/google";
 import { Footer } from "@/features/footer";
 import { Header } from "@/features/header";
+import { Newsletter } from "@/features/newsletter";
 import "./globals.css";
 
 // Design uses Integral CF (headings) and Satoshi (body), which are not
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <Header />
         {children}
+        <Newsletter />
         <Footer />
       </body>
     </html>
